@@ -1,0 +1,31 @@
+{% extends 'pages/base.html' %}
+
+{% block title %}{{ module.title }} | DevPortal{% endblock title %}
+
+{% block content %}
+<div class="card hero-card shadow-sm border-0 rounded-4 p-4 p-md-5">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <span class="badge bg-dark px-3 py-2">Phase {{ module.id }} Overview</span>
+        {% if module.is_completed %}
+            <span class="badge bg-success px-3 py-2">Status: Completed</span>
+        {% else %}
+            <span class="badge bg-warning text-dark px-3 py-2">Status: Active</span>
+        {% endif %}
+    </div>
+
+    <h1 class="h2 fw-bold text-dark mb-2">{{ module.title }}</h1>
+    <p class="text-primary fw-semibold mb-4">Core Stack: {{ module.tech }}</p>
+
+    <p class="lead text-secondary mb-4">{{ module.summary }}</p>
+
+    <div class="p-3 bg-light rounded-3 border mb-4">
+        <strong>Total Scope:</strong> {{ module.lessons }} structured hands-on sessions.
+    </div>
+
+    <div>
+        <a href="{% url 'modules_list' %}" class="btn btn-outline-secondary btn-sm">&larr; Back to All Modules</a>
+    </div>
+</div>
+{% endblock content %}
+
+

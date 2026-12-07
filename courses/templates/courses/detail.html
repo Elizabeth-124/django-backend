@@ -1,0 +1,31 @@
+{% extends 'pages/base.html' %}
+
+{% block title %}{{ course.title }} | DevPortal{% endblock title %}
+
+{% block content %}
+<div class="card hero-card shadow-sm border-0 rounded-4 p-4 p-md-5">
+    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+        <span class="badge bg-primary px-3 py-2">{{ course.level }} Track</span>
+        <span class="text-muted small">Duration: <strong>{{ course.duration }}</strong> &bull; Instructor: <strong>{{ instructor }}</strong></span>
+    </div>
+
+    <h1 class="h2 fw-bold text-dark mb-3">{{ course.title }}</h1>
+    <p class="lead text-secondary mb-4">{{ course.summary }}</p>
+
+    <div class="p-4 bg-light rounded-3 border mb-4">
+        <h2 class="h6 fw-bold text-dark text-uppercase mb-3">What You Will Learn</h2>
+        <ul class="list-group list-group-flush rounded-3">
+            {% for topic in course.topics %}
+                <li class="list-group-item bg-transparent px-0 py-2 small">
+                    <span class="text-primary fw-bold me-2">&check;</span> {{ topic }}
+                </li>
+            {% endfor %}
+        </ul>
+    </div>
+
+    <div class="d-flex justify-content-between align-items-center">
+        <a href="{% url 'courses:catalog' %}" class="btn btn-outline-secondary btn-sm">&larr; Back to Catalog</a>
+        <span class="small text-muted">Course ID: <code>{{ course.slug }}</code></span>
+    </div>
+</div>
+{% endblock content %}

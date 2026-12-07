@@ -1,0 +1,16 @@
+{% extends 'pages/base.html' %}
+{% block title %}{{ page_title }} Dev Portal{% endblock title %}
+{% block content %}
+<div class="card hero-card shadow-sm border-0 rounded-4 p-4 p-md-5">
+    <h1 class="h3 fw-bold text-dark mb-3">About this Application</h1>
+    <p class="text-secondary">
+        Built by <strong>{{ developer_name }}</strong>using Python and Django's MVT architecture.
+    </p>
+    <p class="text-muted small mb-4">
+        Thanks to template inheritance, our navbar, footer, and custom stylesheet are maintained in a single master file.
+    </p>
+    <div>
+        <a href="/" class="btn btn-outline-primary btn-sm">&larr; Back to Home</a>
+    </div>
+</div>
+{% endblock content %}

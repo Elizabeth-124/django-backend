@@ -1,0 +1,30 @@
+{% extends 'pages/base.html' %}
+{% block title %}{{ page_title }} Dev Portal{% endblock title %}
+{% block content %}
+
+<div class="container" style="max-width: 720px;">
+    <div class="card shadow-sm border-0 rounded-4 p-4 p-md-5">
+        <span class="badge bg-primary-subtle text-primary border border-primary-subtle mb-3 align-self-start px-3 py-2">
+                    Get in touch with us!
+                </span>
+                <h1 class="fw-bold text-dark mb-3">Contact Us</h1>
+                <p class="text-secondary mb-4">Any questions or feedback? We'd love to hear from you!</p>
+        <div class="mb-3">
+            <label class="form-label">Name</label>
+            <input type="text" class="form-control">
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Email</label>
+            <input type="email" class="form-control">
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Subject</label>
+            <input type="text" class="form-control">
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Message</label>
+            <textarea class="form-control" rows="4"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Submit</button>
+</div>
+{% endblock content %}

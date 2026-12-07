@@ -1,0 +1,19 @@
+body{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+
+}
+main{
+    flex: 1;
+}
+.brand-accent{
+    color: #5e72e4 !important;
+}
+.hero-cards{
+    border-top: 4px solid #9ecaf5;
+    transition: transform 0.2s ease;
+}
+.hero-card:hover{
+    transform: translateY(-2px);
+}
