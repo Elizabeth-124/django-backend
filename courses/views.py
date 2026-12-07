@@ -62,4 +62,4 @@ def course_detail_view(request, slug):
     context = {
         "course": course,
     }
-    return render(request, "courses/course_detail.html", context)
+    return render(request, "courses/detail.html", context)
